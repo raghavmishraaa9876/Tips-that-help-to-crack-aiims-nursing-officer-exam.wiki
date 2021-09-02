@@ -2,14 +2,14 @@
 
 **1. Follow the nursing exam study guide **
 
-A standout amongst other approaches to center your nursing contemplates is to base your learning around the aiims nursing officer exam preparation. Auditing an investigation guide not just uncovers which branches of knowledge the nursing exam centers around, yet in addition how the test presents questions. Obviously, not all you require to know as a medical attendant is contained in the authorizing exam, yet in the event that you concentrate towards the nursing exam from the beginning, you'll feel more sure on testing day. 
+A standout amongst other approaches to center your nursing contemplates is to base your learning around the [aiims nursing officer exam preparation](https://www.nursingnextlive.com/Home/exam_details/21). Auditing an investigation guide not just uncovers which branches of knowledge the nursing exam centers around, yet in addition how the test presents questions. Obviously, not all you require to know as a medical attendant is contained in the authorizing exam, yet in the event that you concentrate towards the nursing exam from the beginning, you'll feel more sure on testing day. 
 
 **2. Study a little consistently **
 
 You can't pack seven days of study into a couple of hours toward the end of the week. Focus on investing a little energy in your nursing concentrates each day, regardless of whether you need to break it into a few more modest augmentations to get it in. You'll feel less overpowered and hold more data. 
 
 **3. Focus on the material covered in class**
-Your educators will relegate numerous parts to peruse every week, in addition to outside assets to survey. Rather than cautiously perusing and illustrating each and every word, follow your class time. What points does the teacher invest energy investigating? What are the central issues shrouded in class? Concentrate on these spaces. In the event that you treat in a serious way aiims norcet mock test, you difinetly clear aiims exam. 
+Your educators will relegate numerous parts to peruse every week, in addition to outside assets to survey. Rather than cautiously perusing and illustrating each and every word, follow your class time. What points does the teacher invest energy investigating? What are the central issues shrouded in class? Concentrate on these spaces. In the event that you treat in a serious way [aiims norcet mock test](https://www.nursingnextlive.com/), you difinetly clear aiims exam. 
 
 **4. Think as far as activity, not realities **
 
